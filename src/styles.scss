@@ -1,6 +1,23 @@
-body{
+@font-face {
+    font-family: Fira_Code;
+    src: url('../public/assets/Fira_Code/FiraCode-VariableFont_wght.ttf');
+}
+
+app-root {
     margin: 0;
+    width: 100%;
+    display: block;
+}
+
+body{
+    display: flex;
+    justify-content: center;
     background-color: #282828;
     height: 100dvh;
-    width: 100%
+    color: white;
+    margin: 0
+}
+
+a{
+    cursor:pointer
 }

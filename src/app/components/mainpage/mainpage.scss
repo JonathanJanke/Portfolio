@@ -1,0 +1,31 @@
+.hero-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100dvh;
+    width: 100%;
+}
+
+.title-container{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Fira_Code';
+    margin: 0;
+    padding: 0
+}
+
+h1{
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 100px;
+    font-weight: 700;
+}
+
+h2{
+    margin: 0;
+    font-size: 50px;
+    font-weight: 100;
+}
