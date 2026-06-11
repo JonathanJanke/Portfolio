@@ -16,17 +16,18 @@
 .left{
     width: 50%;
     display: flex;
+    align-items: center;
     justify-content: space-evenly
 }
 
-button{
+.button-container{
     display: flex;
     justify-content: center;
     align-items: center;
 
     background-color: #182321;
     color: white;
-    border: 1px solid white;
+    border: 1px solid #3DC4A8;
     border-radius: 20px;
     width: 116px;
     font-family: 'Fira_Code';
@@ -40,8 +41,12 @@ button{
     color: white;
     border-radius: 20px;
     width: 32px;
-    height: 24px;
+    height: 20px;
     padding: 4px 19px;
+}
+
+.left a:hover{
+    color: #3DC4A8
 }
 
 .active{
