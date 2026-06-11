@@ -1,6 +1,9 @@
 <section class="header">
     <div class="left">
-        <div class="buttton-lang"></div>
+        <button>
+            <span (click)="changeLang('en')" id="lang-en" class="lang-button active">EN</span>
+            <span (click)="changeLang('de')" id="lang-de" class="lang-button">DE</span>
+        </button>
         <a>About me</a>
         <a>Skills</a>
         <a>Projects</a>

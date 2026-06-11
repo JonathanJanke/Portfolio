@@ -19,3 +19,30 @@
     justify-content: space-evenly
 }
 
+button{
+    display: flex;
+    gap: 10px;
+
+    background-color: #182321;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    
+    padding: 4px;
+    font-family: 'Fira_Code';
+    font-size: 16px;
+
+    cursor: pointer
+}
+
+.lang-button{
+    background-color: #182321;
+    color: white;
+    border-radius: 20px;
+    
+    padding: 4px;
+}
+
+.active{
+    background-color: rgb(62, 208, 178);
+}
