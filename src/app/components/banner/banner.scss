@@ -1,0 +1,48 @@
+.carousel{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    overflow: hidden;
+    background-color: #2E3736;
+    max-width: 100vw;
+    transform: rotate(-3deg);
+    
+    position: absolute;
+    bottom: 120px;
+    left: 0;
+}
+
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    animation: spin 20s infinite linear;
+    padding-right: 16px;
+    flex-wrap: nowrap;
+}
+
+.group span{
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.card{
+    flex: 0 0 20px;
+    height: 10px;
+    padding: 16px;
+    background: cornflowerblue;
+    font-size: 48px;
+    border-radius: 4px;
+    text-align: center;
+    align-content: center;
+}
+
+@keyframes spin {
+    from {transform: translateX(0);}
+    to {transform: translateX(-100%);}
+}
