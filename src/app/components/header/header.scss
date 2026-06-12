@@ -28,9 +28,32 @@
 
 .left{
     width: 50%;
+    
     display: flex;
     align-items: center;
     justify-content: space-evenly
+}
+
+.navlinks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.navlink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hover_dot{
+    opacity: 0;
+    width: 8px;
+    height: 8px;
+    background-color: #3DC4A8;
+    border-radius: 50%;
 }
 
 .button-container{
@@ -51,11 +74,23 @@
 
 .lang-button{
     background-color: #182321;
-    color: white;
+    color: rgb(33, 93, 83);
     border-radius: 20px;
     width: 32px;
     height: 20px;
     padding: 4px 19px;
+}
+
+.button-container:hover{
+    border: 1px solid white;
+}
+
+.lang-button:hover{
+    color: #3DC4A8
+}
+
+.navlink:hover .hover_dot{
+    opacity: 1;
 }
 
 .left a:hover{
@@ -64,4 +99,10 @@
 
 .active{
     background-color: rgb(62, 208, 178);
+    color: white;
+}
+
+.active:hover{
+    background-color: rgb(62, 208, 178);
+    color: white;
 }

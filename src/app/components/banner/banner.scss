@@ -8,14 +8,16 @@ body{
     height: 60px;
     display: flex;
     overflow: hidden;
-    background-color: #2E3736;
+    background-color: rgba(46, 55, 54, 0.4);
     max-width: 100vw;
     transform: rotate(-4deg);
     
     position: absolute;
-    bottom: 100px;
+    bottom: 80px;
     left: 0;
     box-sizing: border-box;
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
 }
 
 .carousel::-webkit-scrollbar{
