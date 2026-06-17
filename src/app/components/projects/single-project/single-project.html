@@ -1,0 +1,8 @@
+<div class="project">
+    <p class="name">{{ value().name }}</p>
+    <p class="stack">
+        @for(tech of value().used_stack; track tech) {
+            {{ tech }}
+        }
+    </p>
+</div>

@@ -4,10 +4,12 @@ import { Hero } from "./components/hero/hero";
 import { Header } from './components/header/header';
 import { AboutMe } from "./components/about-me/about-me";
 import { Skills } from './components/skills/skills';
+import { Projects } from './components/projects/projects';
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Hero, AboutMe, Skills],
+  imports: [RouterOutlet, Header, Hero, AboutMe, Skills, Projects],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

@@ -1,0 +1,14 @@
+<section class="projects-section">
+    <div class="projects-wrapper">
+        <span class="pr-header">Portfolio</span>
+        <h2 class="pr-h2">Featured Projects</h2>
+
+        <span class="pr-slogan"> Explore a section of my work here - interact with projects to see my skills in action.</span>
+
+        <div class="projects">
+            @for(project of projects; track project.name){
+                <single-project [value]="project"></single-project>
+            }
+        </div>
+    </div>
+</section>

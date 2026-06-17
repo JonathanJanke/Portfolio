@@ -1,0 +1,43 @@
+.projects-section{
+    position: absolute;
+    left:0;
+    background: rgb(28, 28, 28);
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.projects-wrapper{
+    width: 100%;
+    max-width: 1440px;
+}   
+
+.pr-header{
+    color: rgba(61, 207, 182, 1);
+    display: flex;
+    justify-content: flex-start;
+}
+
+.pr-h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: rgb(61, 207, 182);
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.pr-slogan{
+    display: flex;
+    width: 60%;
+    padding-bottom: 20px;
+}
+
+.projects{
+    width: 60%;
+    border-top: solid 0.5px rgb(61, 207, 182);
+    border-bottom: solid 0.5px rgb(61, 207, 182);
+}
