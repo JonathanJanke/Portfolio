@@ -1,0 +1,17 @@
+<h2>Technologies</h2>
+<div class="skills-container">
+  <div class="skills-description">
+    <h3>Skill Set</h3>
+    <p>A short introduction of your skils. Highlight you expertise of using different front-end technologies
+        and emphasize your openness to learning and adapting to new technologies. Show how importatn it is for you to keep up with the rapid changes in web development.
+    </p>
+    <h3><span class="h3-front">You need</span> <span> another skill?</span></h3>
+    <p> Feel free to conatact me. I look forward to expanding on my previous knowledge.</p>
+    <button>Let´s talk</button>
+  </div>
+  <div class="skills-icons">
+    @for (skill of skills; track skill.name){
+        <single-skill [value]="skill"></single-skill>
+    }
+  </div>
+</div>

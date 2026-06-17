@@ -1,0 +1,13 @@
+.skill{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: nowrap;
+}
+
+:host ::ng-deep .skill> div> svg{
+    height: 100px;
+    width: 100px;
+}

@@ -3,10 +3,11 @@ import { RouterOutlet } from '@angular/router';
 import { Hero } from "./components/hero/hero";
 import { Header } from './components/header/header';
 import { AboutMe } from "./components/about-me/about-me";
+import { Skills } from './components/skills/skills';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Hero, AboutMe],
+  imports: [RouterOutlet, Header, Hero, AboutMe, Skills],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

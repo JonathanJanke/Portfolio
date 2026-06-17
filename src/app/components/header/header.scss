@@ -13,25 +13,21 @@
 }
 
 .right{
-    padding-right: 80px;
-    
     display: flex;
-    justify-content: center;    
+    justify-content: center;
     align-items: center;
 }
 
 .logo{
-    padding-top: 20px;
-    width: 80px;
-    height: 60px;
+    width: 100px;
+    height: 100px;
+    overflow: visible;
 }
 
 .left{
-    width: 50%;
-    
     display: flex;
     align-items: center;
-    justify-content: space-evenly
+    justify-content: space-evenly;
 }
 
 .navlinks{
@@ -69,7 +65,7 @@
     font-family: 'Fira_Code';
     font-size: 16px;
 
-    cursor: pointer
+    cursor: pointer;
 }
 
 .lang-button{
@@ -86,7 +82,7 @@
 }
 
 .lang-button:hover{
-    color: #3DC4A8
+    color: #3DC4A8;
 }
 
 .navlink:hover .hover_dot{
@@ -94,7 +90,7 @@
 }
 
 .left a:hover{
-    color: #3DC4A8
+    color: #3DC4A8;
 }
 
 .active{
@@ -106,3 +102,15 @@
     background-color: rgb(62, 208, 178);
     color: white;
 }
+
+.logo{
+    padding-top: 20px;
+    height: 60px;
+    width: 60px;
+}
+
+// Logo
+.st0{fill:#0B2323;}
+.st1{fill:url(#SVGID_1_);}
+.st2{fill:#18C1A5;}
+.st3{fill:#FFFFFF;}
