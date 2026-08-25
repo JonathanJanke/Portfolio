@@ -1,10 +1,29 @@
-.project{
+.project-wrapper{
     width: 100%;
-    border-bottom: solid 0.5px rgb(61, 207, 182);
-
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 10px 0px;
+}
+
+.project{
+    width: 60%;
+    height: 80px;
+    border-bottom: solid 0.5px rgb(61, 207, 182);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.project:hover + .d_none{
+    display:block;
+}
+
+.project:hover{
+    background-color: #0B3931;
 }
 
 .name{
@@ -12,3 +31,26 @@
     font-weight: 700;
 }
 
+.d_none{
+    display: none;
+}
+
+.img-wrapper{
+    max-width: 40%;
+    height: 120px;
+    width: 240px;
+}
+.bg{
+    display: flex;
+    align-items: flex-start;
+    background: url(/assets/pic_bg.png);
+    height: 160px;
+    width: 280px;
+    object-fit: cover;
+}
+
+img{
+    width: 260px;
+    height: 140px;
+    border-radius: 20px;
+}

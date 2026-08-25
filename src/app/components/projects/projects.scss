@@ -8,7 +8,7 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-
+    padding-top: 40px;
 }
 
 .projects-wrapper{
@@ -20,6 +20,7 @@
     color: rgba(61, 207, 182, 1);
     display: flex;
     justify-content: flex-start;
+    font-size: 24px;
 }
 
 .pr-h2{
@@ -32,12 +33,12 @@
 
 .pr-slogan{
     display: flex;
-    width: 60%;
+    width: 40%;
     padding-bottom: 20px;
 }
 
 .projects{
-    width: 60%;
-    border-top: solid 0.5px rgb(61, 207, 182);
-    border-bottom: solid 0.5px rgb(61, 207, 182);
+    width: 100%;
 }
+
+

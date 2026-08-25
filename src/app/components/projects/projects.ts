@@ -12,19 +12,25 @@ export class Projects {
 
   projects: Project[]=[
     {
-    name: 'Pokedex',
+    name: 'Join',
     used_stack: ['HTML', 'CSS', 'JavaScript'],
-    img: 'Kein Bild vorhanden',
+    img: 'assets/join.png',
+    github: "Link",
+    livetest: "Link"
     },
     {
-    name: 'Bestell-App',
+    name: 'Pokédex',
     used_stack: ['HTML', 'CSS', 'JavaScript'],
-    img: 'Kein Bild vorhanden',
+    img: 'assets/pokedex.png',
+    github: "Link",
+    livetest: "Link"
     },
     {
-    name: 'Sakura Ramen',
+    name: 'Sharkie',
     used_stack: ['HTML', 'CSS', 'JavaScript'],
-    img: 'Kein Bild vorhanden',
+    img: 'assets/sharkie.png',
+    github: "Link",
+    livetest: "Link"
     },
   ];
 }

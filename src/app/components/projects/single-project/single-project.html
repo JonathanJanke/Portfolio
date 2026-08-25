@@ -1,8 +1,15 @@
-<div class="project">
-    <p class="name">{{ value().name }}</p>
-    <p class="stack">
-        @for(tech of value().used_stack; track tech) {
+<div class="project-wrapper">
+    <div class="project">
+        <p class="name">{{ value().name }}</p>
+        <p class="stack">
+            @for(tech of value().used_stack; track tech) {
             {{ tech }}
-        }
-    </p>
+            }
+        </p>
+    </div>
+    <div class="d_none img-wrapper">
+        <div class="bg">
+            <img src="{{ value().img }}" alt="{{ value().name }}">
+        </div>
+    </div>
 </div>
